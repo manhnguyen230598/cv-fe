@@ -1,0 +1,15 @@
+.info-home{
+    padding: 0px 10%;
+    &__item{
+        width: 60%;
+        padding: 20px;
+        text-align: left;
+    }
+    &__img{
+         width: 40%;
+        padding: 20px;
+        // img{
+        //     opacity: 0.8;
+        // }
+    }
+}

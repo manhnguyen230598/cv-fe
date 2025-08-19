@@ -1,0 +1,13 @@
+// src/styles/snow.scss
+.snow-canvas {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 1280px;
+  margin: auto;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(to bottom, #00111a, #001a2e);
+}
